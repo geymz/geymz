@@ -1,10 +1,10 @@
 # Hi, I'm Gamze Hazan ÖĞMEN 👋
 
-**Software Engineering Graduate | Full-Stack Development | AI Enthusiast**
+**Software Engineering Student | Full-Stack Development | AI Enthusiast**
 
-I'm a software engineering graduate interested in building useful web applications, reliable backend services, and AI-powered products. I'm expanding my software engineering foundation toward applied artificial intelligence and machine learning.
+I'm a software engineering student interested in building useful web applications, reliable backend services, and AI-powered products. I'm expanding my software engineering foundation toward applied artificial intelligence and machine learning.
 
-📍 Ankara, Türkiye · Open to junior software engineering opportunities
+📍 Ankara, Türkiye
 
 ## Technical Skills
 
