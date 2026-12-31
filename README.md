@@ -1,13 +1,31 @@
+# Hi, I'm Gamze Hazan ÖĞMEN 👋
 
-## 👋 Hi, I'm Gamze!
+**Software Engineering Graduate | Full-Stack Development | AI Enthusiast**
 
-🎓 I'm a Software Engineering student.     
-🛠️ I develop full-stack web applications using the MERN stack.   
-🌐 I build backend services following RESTful API architecture.   
+I'm a software engineering graduate interested in building useful web applications, reliable backend services, and AI-powered products. I'm expanding my software engineering foundation toward applied artificial intelligence and machine learning.
 
+📍 Ankara, Türkiye · Open to junior software engineering opportunities
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-</a> </p>
+## Technical Skills
 
+- **Languages:** TypeScript, JavaScript, Java, HTML, CSS
+- **Frontend:** React, Next.js, Tailwind CSS, Sass
+- **Backend:** Node.js, Express.js, REST APIs
+- **Database:** MongoDB
+- **Tools:** Git, GitHub
+
+## Featured Project
+
+### [Bloomora](https://github.com/geymz/pomodoro)
+
+A full-stack productivity platform built with Next.js and TypeScript. It brings together Pomodoro timers, task management, productivity dashboards, collaborative study rooms, and AI-assisted content moderation.
+
+## Learning Focus
+
+- Python and machine learning fundamentals
+- Applied AI, large language models, and retrieval-augmented generation (RAG)
+- Backend engineering, automated testing, and deployment
+
+## Let's Connect
+
+[LinkedIn](https://www.linkedin.com/in/gamze-hazan-%C3%B6%C4%9Fmen-45aa1a279) · [GitHub](https://github.com/geymz)
